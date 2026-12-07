@@ -17,34 +17,34 @@
 
 ### Programming Languages
 
-JavaScript
-C#
-SQL
+JavaScript,
+C#,
+SQL.
 
 ### Frontend Development
 
-React
-HTML / CSS
-Material UI (MUI)
-Bootstrap
-Tailwind CSS
+React,
+HTML / CSS,
+Material UI (MUI),
+Bootstrap,
+Tailwind CSS.
 
 ### Backend Development
 
-Node.js
-Express.js
-ASP.NET Core
-REST APIs
+Node.js,
+Express.js,
+ASP.NET Core,
+REST APIs.
 
 ### Databases
 
-PostgreSQL
-SQL Server
-MySQL
+PostgreSQL,
+SQL Server,
+MySQL.
 
 ### Tools
 
-Git
-GitHub
-Postman
-Swagger
+Git,
+GitHub,
+Postman,
+Swagger.
