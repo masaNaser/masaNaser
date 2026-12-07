@@ -18,9 +18,7 @@
 ### Programming Languages
 
 JavaScript
-
 C#
-
 SQL
 
 ### Frontend Development
