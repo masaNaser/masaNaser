@@ -1,6 +1,6 @@
 ## 👋 Hi, I'm Masa
 
-### 💻 Front-end Developer
+### 💻 Full Stack Developer
 
 - 🎓 Senior at Palestine Technical University – Kadoorie
 - 🌍 Palestine
@@ -13,10 +13,40 @@
 
 ---
 
-### 🛠 Skills
-- React
-- JavaScript
-- HTML / CSS
-- Material UI
-- Tailwind CSS
+### 🛠 Technical Skills
 
+### Programming Languages
+
+JavaScript
+
+C#
+
+SQL
+
+### Frontend Development
+
+React
+HTML / CSS
+Material UI (MUI)
+Bootstrap
+Tailwind CSS
+
+### Backend Development
+
+Node.js
+Express.js
+ASP.NET Core
+REST APIs
+
+### Databases
+
+PostgreSQL
+SQL Server
+MySQL
+
+### Tools
+
+Git
+GitHub
+Postman
+Swagger
